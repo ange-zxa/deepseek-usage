@@ -13,3 +13,5 @@ out/**
 !out/balanceViewProvider.js
 !out/deepseekClient.js
 !out/types.js
+
+dsh/**
